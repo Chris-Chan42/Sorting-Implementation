@@ -1,0 +1,14 @@
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\bin\Debug\net9.0\Sorting.exe
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\bin\Debug\net9.0\Sorting.deps.json
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\bin\Debug\net9.0\Sorting.runtimeconfig.json
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\bin\Debug\net9.0\Sorting.dll
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\bin\Debug\net9.0\Sorting.pdb
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.AssemblyInfoInputs.cache
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.AssemblyInfo.cs
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.csproj.CoreCompileInputs.cache
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.dll
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\refint\Sorting.dll
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.pdb
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\Sorting.genruntimeconfig.cache
+C:\Users\fifa6\Downloads\CSharpSorting-main\CSharpSorting-main\Sorting\obj\Debug\net9.0\ref\Sorting.dll
